@@ -1,0 +1,16 @@
+Subject,SubjectClass,Predicate,Object,ObjectClass
+LFPBattery,Battery,hasCurrent_MaxDischarge,2500,int
+INR18650-2500A,LFPBattery,hasWeight,50.0,int
+INR18650-2500A,LFPBattery,hasTemperature_Discharge,60.0,int
+INR18650-2500A,LFPBattery,hasDischargingCutOfVoltage,2.75,float
+INR18650-2500A,LFPBattery,hasCurrent_MaxCharge,1250.0,int
+BatteryCell,Battery,hasDischargingCutOfVoltage,3.6,float
+BatteryCell,Battery,hasCurrent_MaxCharge,3000,int
+LFPBattery,Battery,hasDiameter,4.0,float
+INR18650-2500A,LFPBattery,hasNominalCapacity,2500.0,int
+INR18650-2500A,LFPBattery,hasDiameter,18.1,float
+INR18650-2500A,LFPBattery,hasHeight,64.9,float
+INR18650-2500A,LFPBattery,hasInternalImpedance,60.0,int
+BatteryCell,Battery,hasCurrent_MaxInstantaneousDischarge,4000,int
+BatteryCell,Battery,hasDiameter,3.7,float
+INR18650-2500A,LFPBattery,hasTemperature_Charge,45.0,int

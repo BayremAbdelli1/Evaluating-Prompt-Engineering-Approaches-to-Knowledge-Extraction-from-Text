@@ -1,0 +1,21 @@
+Subject,SubjectClass,Predicate,Object,ObjectClass
+LIR18650-2600mAh,LFPBattery,hasCurrent_RapidDischarge,1.3,int
+BatteryCell,Battery,hasWeight,3500,int
+BatteryCell,Battery,hasCycle,3000,int
+BatteryCell,Battery,hasTemperature_Storage_6Months,5000,int
+LIR18650-2600mAh,LFPBattery,hasNominalVoltage,3.7,int
+BatteryCell,Battery,hasChargingCutOffVoltage,4000,int
+BatteryCell,Battery,hasWeight,4000,int
+BatteryCell,Battery,hasInternalImpedance,4200,int
+LFPBattery,Battery,hasCurrent_StandardCharge,2000,int
+BatteryCell,Battery,hasCurrent_StandardDischarge,3000,int
+LIR18650-2600mAh,LFPBattery,hasInternalImpedance,70,int
+BatteryCell,Battery,hasTemperature_Discharge,2500,int
+BatteryCell,Battery,hasTemperature_Discharge,2500,int
+BatteryCell,Battery,hasTemperature_Charge,5000,int
+LIR18650-2600mAh,LFPBattery,hasTemperature_Storage_1Month,35,int
+LIR18650-2600mAh,LFPBattery,hasTypicalCapacity,2550,int
+LIR18650-2600mAh,LFPBattery,hasHeight,65.2 ,int
+BatteryCell,Battery,hasCurrent_RapidCharge,2500,int
+LIR18650-2600mAh,LFPBattery,hasTemperature_Discharge,60,int
+BatteryCell,Battery,hasCurrent_RapidDischarge,4200,int

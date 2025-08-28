@@ -1,0 +1,35 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <http://test.org/battery.owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BatteryCellShape a sh:NodeShape ;
+    sh:targetClass ex:BatteryCell ;
+
+    sh:property [
+        sh:path ex:hasDischargingCutOfVoltage ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0.0 ;
+        sh:maxInclusive 2.0 ;
+        sh:message "Discharging cutoff voltage must be between 0 and 2V" ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    sh:property [
+        sh:path ex:hasDischargingCutOffVoltage ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0.0 ;
+        sh:maxInclusive 1.0 ;
+        sh:message "Discharging cutoff voltage must be between 0 and 1V" ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    sh:property [
+        sh:path ex:hasCurrent_MaxCharge ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0 ;
+        sh:maxInclusive 1 ;
+        sh:message "Max charge current must be between 0 and 1" ;
+        sh:severity sh:Violation ;
+    ] .

@@ -1,0 +1,22 @@
+Subject,SubjectClass,Predicate,Object,ObjectClass
+LIR18650-2600mAh,Battery,hasNominalVoltage,2500,int
+LIR18650-2600mAh,LFPBattery,hasTypicalCapacity,2550,int
+LIR18650-2600mAh,LFPBattery,hasCurrent_RapidCharge,1.3,int
+LIR18650-2600mAh,Battery,hasCurrent_StandardCharge,2500,int
+LIR18650-2600mAh,LFPBattery,hasDiameter,18.4,int
+LIR18650-2600mAh,Battery,hasChargingCutOffVoltage,5000,int
+LIR18650-2600mAh,LFPBattery,hasNominalVoltage,3.7,int
+LIR18650-2600mAh,LFPBattery,hasChargingCutOffVoltage,4.20,int
+LIR18650-2600mAh,LFPBattery,hasCurrent_MaxPulseDischarge,2.6,int
+LIR18650-2600mAh,Battery,hasDiameter,3500,int
+LIR18650-2600mAh,LFPBattery,hasTemperature_Storage_1Month,35,int
+LIR18650-2600mAh,Battery,hasCurrent_RapidCharge,4200,int
+LIR18650-2600mAh,Battery,hasCurrent_StandardCharge,5000,int
+LIR18650-2600mAh,Battery,hasNominalVoltage,2500,int
+LIR18650-2600mAh,LFPBattery,hasWeight,46,int
+LIR18650-2600mAh,LFPBattery,hasDischargeCutOffVoltage,"4,2",int
+LIR18650-2600mAh,LFPBattery,hasCurrent_StandardCharge,0.52 ,int
+LIR18650-2600mAh,LFPBattery,hasInternalImpedance,70,int
+LIR18650-2600mAh,LFPBattery,hasNominalCapacity,2600,int
+LIR18650-2600mAh,LFPBattery,hasCurrent_StandardDischarge,0.52 ,int
+LIR18650-2600mAh,Battery,hasTemperature_Discharge,2500,int

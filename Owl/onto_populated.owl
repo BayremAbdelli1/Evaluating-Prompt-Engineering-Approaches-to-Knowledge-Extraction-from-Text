@@ -1,0 +1,174 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://test.org/battery.owl"
+         xmlns="http://test.org/battery.owl#">
+
+<owl:Ontology rdf:about="http://test.org/battery.owl">
+  <owl:imports rdf:resource="http://www.w3.org/2006/time"/>
+</owl:Ontology>
+
+<owl:ObjectProperty rdf:about="#hasAnode">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+  <rdfs:domain rdf:resource="#LFPBattery"/>
+  <rdfs:domain rdf:resource="#NMCBattery"/>
+  <rdfs:range rdf:resource="#Anode"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasCathode">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+  <rdfs:domain rdf:resource="#LFPBattery"/>
+  <rdfs:domain rdf:resource="#NMCBattery"/>
+  <rdfs:range rdf:resource="#Cathode"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasCells">
+  <rdfs:domain rdf:resource="#BatteryModul"/>
+  <rdfs:range rdf:resource="#BatteryCell"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasData">
+  <rdfs:domain rdf:resource="#BatteryCell"/>
+  <rdfs:range rdf:resource="#TimeSeriesData"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasDataCollection">
+  <rdfs:domain rdf:resource="#TimeSeriesData"/>
+  <rdfs:range rdf:resource="#TimeSeriesCollection"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasModules">
+  <rdfs:domain rdf:resource="#BatteryPack"/>
+  <rdfs:range rdf:resource="#BatteryModul"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasTimeStamp">
+  <rdfs:domain rdf:resource="#TimeSeriesCollection"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2006/time#Instant"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasType">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+  <rdfs:domain rdf:resource="#Battery"/>
+  <rdfs:domain rdf:resource="#BatteryCell"/>
+  <rdfs:range rdf:resource="#LFPBattery"/>
+  <rdfs:range rdf:resource="#NMCBattery"/>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#hasChargingCutOfVoltage">
+  <rdfs:domain rdf:resource="#Battery"/>
+  <rdfs:domain rdf:resource="#BatteryCell"/>
+  <rdfs:domain rdf:resource="#BatteryPack"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasCurrent">
+  <rdfs:domain rdf:resource="#TimeSeriesCollection"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasCycle">
+  <rdfs:domain rdf:resource="#Battery"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasDensity">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+  <rdfs:domain rdf:resource="#Battery"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasDischargingCutOfVoltage">
+  <rdfs:domain rdf:resource="#Battery"/>
+  <rdfs:domain rdf:resource="#BatteryCell"/>
+  <rdfs:domain rdf:resource="#BatteryPack"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasNominalCapacity">
+  <rdfs:domain rdf:resource="#Anode"/>
+  <rdfs:domain rdf:resource="#Battery"/>
+  <rdfs:domain rdf:resource="#BatteryCell"/>
+  <rdfs:domain rdf:resource="#Cathode"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasNominalVoltage">
+  <rdfs:domain rdf:resource="#Battery"/>
+  <rdfs:domain rdf:resource="#BatteryCell"/>
+  <rdfs:domain rdf:resource="#BatteryPack"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasSOC">
+  <rdfs:domain rdf:resource="#Battery"/>
+  <rdfs:domain rdf:resource="#BatteryPack"/>
+  <rdfs:domain rdf:resource="#TimeSeriesCollection"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasSOH">
+  <rdfs:domain rdf:resource="#Battery"/>
+  <rdfs:domain rdf:resource="#BatteryCell"/>
+  <rdfs:domain rdf:resource="#BatteryPack"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasTemperature">
+  <rdfs:domain rdf:resource="#Battery"/>
+  <rdfs:domain rdf:resource="#BatteryPack"/>
+  <rdfs:domain rdf:resource="#TimeSeriesCollection"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasVolatge">
+  <rdfs:domain rdf:resource="#TimeSeriesCollection"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#LFPBattery">
+  <rdfs:subClassOf rdf:resource="#BatteryCell"/>
+</owl:Class>
+
+<owl:Class rdf:about="#NMCBattery">
+  <rdfs:subClassOf rdf:resource="#BatteryCell"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Anode">
+  <rdfs:subClassOf rdf:resource="#Material"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Cathode">
+  <rdfs:subClassOf rdf:resource="#Material"/>
+</owl:Class>
+
+<owl:Class rdf:about="#BatteryModul">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#BatteryCell">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#TimeSeriesData">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#TimeSeriesCollection">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#BatteryPack">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Battery">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Material">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+
+</rdf:RDF>

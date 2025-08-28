@@ -1,0 +1,22 @@
+Subject,SubjectClass,Predicate,Object,ObjectClass
+INR18650-2500A,LFPBattery,hasNominalCapacity,2500,int
+INR18650-2500A,LFPBattery,hasMinimalCapacity,2450,int
+INR18650-2500A,LFPBattery,hasNominalVoltage,3.70 ,float
+INR18650-2500A,LFPBattery,hasDischargingCutOfVoltage,2.75 ,float
+INR18650-2500A,LFPBattery,hasChargingCutOfVoltage,4.20,float
+INR18650-2500A,LFPBattery,hasCurrent_StandardCharge,500,int
+INR18650-2500A,LFPBattery,hasCurrent_EndCharge,25,int
+INR18650-2500A,LFPBattery,hasCurrent_MaxCharge,1250,int
+INR18650-2500A,LFPBattery,hasCurrent_StandardDischarge,500,int
+INR18650-2500A,LFPBattery,hasCurrent_Maxcharge,1250,int
+INR18650-2500A,LFPBattery,hasCurrent_MaxDischarge,2500,int
+INR18650-2500A,LFPBattery,hasCurrent_MaxInstantaneousDischarge,5000,int
+INR18650-2500A,LFPBattery,hasCycle,300,int
+INR18650-2500A,LFPBattery,hasInternalImpedance,60,int
+INR18650-2500A,LFPBattery,hasWeight,50,int
+INR18650-2500A,LFPBattery,hasTemperature_Charge,45,int
+INR18650-2500A,LFPBattery,hasTemperature_Discharge,60,int
+INR18650-2500A,LFPBattery,hasTemperature_Storage_1Month,45,int
+INR18650-2500A,LFPBattery,hasTemperature_Storage_6Months,45,int
+INR18650-2500A,LFPBattery,hasHeight, 64.90,float
+INR18650-2500A,LFPBattery,hasDiameter,18.10,float
